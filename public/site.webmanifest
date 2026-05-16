@@ -1,0 +1,22 @@
+{
+  "name": "Next Three Game",
+  "short_name": "Three Game",
+  "description": "A browser game template built with Next.js and Three.js.",
+  "start_url": "/",
+  "display": "fullscreen",
+  "background_color": "#f0f0f3",
+  "theme_color": "#f0f0f3",
+  "orientation": "landscape",
+  "icons": [
+    {
+      "src": "/icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/apple-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
